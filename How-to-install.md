@@ -4,7 +4,7 @@
 * For example tables, run the sql code in your database. The SQL code is in the following directory: example_database_tables
 * Tip: Make regular updates of your database, so when something goes wrong you still have your latest database.
 
-## Android applicatie:
+## Android application:
 * The Android device needs to have a NFC scanner!
 * Install Android Studio.
 * Open the directory android\SymposiumCheckIn .
