@@ -4,11 +4,6 @@
 * Make changes and commit on a regular basis.
 * When everything is well, make a pull request to this repository.
 
-## Database:
-* Make your own phpmyadmin database
-* For example tables, run the sql code in your database. The SQL code is in the following directory: example_database_tables
-* Tip: Make regular updates of your database, so when something goes wrong you still have your latest database.
-
 ## Android application:
 **The application automatically creates the required tables in your Oege database when logging in to the app for the first time, so it isn't necessary to run any SQL. This works out of the box.**
 * The Android device needs to have a NFC scanner!
@@ -20,6 +15,11 @@
 * Build the application on your Android device and you should be able to login the app, using your Oege credentials.
 	
 ## Java application:
+### Database
+* Make your own phpmyadmin database
+* For example tables, run the sql code in your database. The SQL code is in the following directory: example_database_tables
+* Tip: Make regular updates of your database, so when something goes wrong you still have your latest database.
+### Application
 * Install Netbeans.
 * Open the following directroy in Netbeans: java_application\Check_in_symposium\hva-bu-check-in\Java applicatie
 * Netbeans will tell you there are a few unresolved issues, you can resolve this issues with the mail.jar in java_application\Check_in_symposium\hva-bu-check-in\Java applicatie\libs\javamail-1.4.7 and opencsv-3.0.jar in java_application\Check_in_symposium\hva-bu-check-in\Java applicatie\libs
