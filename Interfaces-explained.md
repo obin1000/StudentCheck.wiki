@@ -4,6 +4,7 @@
 
 <img src="https://github.com/obin1000/StudentCheck/blob/master/Images/Homescreen_Disabled.jpg?raw=true" width="49%">
 <img src="https://github.com/obin1000/StudentCheck/blob/master/Images/Homescreen_Enabled.jpg?raw=true" width="49%">
+
 This is the main screen of the application. 
 
 The two indicators in the top of the screen show whether the application is ready to start scanning students, these both need to be green. When the indicator is red it is not ready to scan. By presssing the text of an indicator it will display a message to explain what the user needs to do to make it work.
