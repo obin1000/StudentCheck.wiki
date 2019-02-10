@@ -1,5 +1,5 @@
 # Class structure
-![GitHub Logo](/Images/Classdiagram.jpeg)
+![Nope](Images/Classdiagram.jpeg)
 Above you can see all the classes in the android application. To give it a closer look, right click on the image and press open image in new tab. We will explain the most important classes to give you an understanding of how the application works.
 
 ## MainActivity 
