@@ -16,6 +16,7 @@ The button "check in via studentnummer" is for students who forgot to bring thei
 
 ## Slidebar
 <img src="https://github.com/obin1000/StudentCheck/blob/master/Images/Slidebar.jpg?raw=true" width="50%">
+The slidebar is used to navigate to other pages. It is opened by pressing the hamburger icon in the topleft corner of the screen or by swiping from the left side of the screen to the right.
 
 ## Checked In
 TODO: implement Checked In page
