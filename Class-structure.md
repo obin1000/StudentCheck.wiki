@@ -19,8 +19,17 @@ After executing the query it is good practice to close the connection.
 
 For the time being the database connection is not secure as it travels over regular TCP, rather than the encrypted version named SSL (so is vulnerable for packet sniffing). This is due to the fact that the Oege server does not support SSL connections, but may decide to do so in the near future.
 
-## Dialog fragments
-TODO: Add info
+## Fragments
+Fragments in android does some kind of interaction with the user. In our case is it used to display different screens. We used two kinds of fragments, the dialogfragment and a fragment. A dialogfragment is a popup screen in android that can be used to get or send information from and to the user. A fragment is an entire screen. In our case the user can switch between fragments with the slidebar.
+
+We created three dialogfragments:
+* CheckInStudentNumberDialogFragment, this lets students enter their studentnumber to log in.
+* AddStudentDatabaseDialogFragment, this adds a new user to the database when an unkown card is scanned.
+* ConnectToDatabaseDialogFragment, this takes database information and creates a database connection from it.
+
+We created two fragments:
+* DatabaseViewFragment, not yet implemented.
+* CheckedInFragment, not yet implemented.
 
 
 
