@@ -2,8 +2,8 @@
 
 ## Homescreen
 
-<img src="https://github.com/obin1000/StudentCheck/blob/master/Images/Homescreen_Disabled.jpg?raw=true" width="50%">
-<img src="https://github.com/obin1000/StudentCheck/blob/master/Images/Homescreen_Enabled.jpg?raw=true" width="50%">
+<img src="https://github.com/obin1000/StudentCheck/blob/master/Images/Homescreen_Disabled.jpg?raw=true" width="49%">
+<img src="https://github.com/obin1000/StudentCheck/blob/master/Images/Homescreen_Enabled.jpg?raw=true" width="49%">
 
 
 ## Slidebar
