@@ -12,8 +12,9 @@
 ## Android application:
 **The application automatically creates the required tables in your Oege database when logging in to the app for the first time, so it isn't necessary to run any SQL. This works out of the box.**
 * The Android device needs to have a NFC scanner!
-* Install Android Studio. [Download Android studio here](https://developer.android.com/studio/)
+* [Download Android studio here](https://developer.android.com/studio/)
 * Create a new project via the option "Check out from version control", and select your forked project.
+<img src="https://github.com/obin1000/StudentCheck/blob/master/Images/AndroidStudioCreate.jpg?raw=true" width="49%">
 * Pair your phone to your computer (You have to turn on Developer options and Debug modus in your phone).
 * Build the application on your Android device and you should be able to login the app, using your Oege credentials.
 	
