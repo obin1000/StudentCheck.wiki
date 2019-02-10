@@ -8,6 +8,6 @@ Happy coding!
 
 **Contents:**
 * [How to install](./How-to-install)
-* [Interfaces explained](https://github.com/obin1000/StudentCheck/wiki/Interfaces-explained)
-* [Class structure](https://github.com/obin1000/StudentCheck/wiki/Class-structure)
-* [Sequence example](https://github.com/obin1000/StudentCheck/wiki/Sequence-example)
+* [Interfaces explained](./Interfaces-explained)
+* [Class structure](./Class-structure)
+* [Sequence example](./Sequence-example)
