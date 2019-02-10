@@ -10,4 +10,3 @@ Happy coding!
 * [How to install](./How-to-install)
 * [Interfaces explained](./Interfaces-explained)
 * [Class structure](./Class-structure)
-* [Sequence example](./Sequence-example)
