@@ -2,8 +2,8 @@
 
 ## Homescreen
 
-<img src="https://github.com/obin1000/StudentCheck/blob/master/Images/Homescreen_Disabled.jpg?raw=true" width="49%" alt="Check repo for homescreen_disabled">
-<img src="https://github.com/obin1000/StudentCheck/blob/master/Images/Homescreen_Enabled.jpg?raw=true" width="49%" alt="Check repo for homescreen_enabled">
+<img src="https://github.com/SoftwareForSchools/StudentCheck/blob/master/Images/Homescreen_Disabled.jpg?raw=true" width="49%" alt="Check repo for homescreen_disabled">
+<img src="https://github.com/SoftwareForSchools/StudentCheck/blob/master/Images/Homescreen_Enabled.jpg?raw=true" width="49%" alt="Check repo for homescreen_enabled">
 
 This is the main screen of the application. 
 
@@ -16,7 +16,7 @@ In the bottom of the screen are two buttons. The "update bedrijfspunten" button 
 The button "check in via studentnummer" is for students who forgot to bring their studentcard. With this button the user can manually insert their studentnummer to check in without a studentcard.
 
 ## Slidebar
-<img src="https://github.com/obin1000/StudentCheck/blob/master/Images/Slidebar.jpg?raw=true" width="50%" alt="Check repo for slidebar">
+<img src="https://github.com/SoftwareForSchools/StudentCheck/blob/master/Images/Slidebar.jpg?raw=true" width="50%" alt="Check repo for slidebar">
 
 The slidebar is used to navigate to other pages. It is opened by pressing the hamburger icon in the topleft corner of the screen or by swiping from the left side of the screen to the right.
 
