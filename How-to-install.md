@@ -10,7 +10,7 @@
 * The Android device needs to have a NFC scanner!
 * [Download Android studio here](https://developer.android.com/studio/)
 * Create a new project via the option "Check out from version control", and select your forked project.
-<img src="https://github.com/obin1000/StudentCheck/blob/master/Images/AndroidStudioCreate.jpg?raw=true" width="100%">
+<img src="https://github.com/obin1000/StudentCheck/blob/master/Images/AndroidStudioCreate.jpg?raw=true" width="100%" alt="Check repo for AndroidStudioCreate">
 
 * Pair your phone to your computer (You have to turn on Developer options and Debug modus in your phone).
 * Build the application on your Android device and you should be able to login the app, using your Oege credentials.
