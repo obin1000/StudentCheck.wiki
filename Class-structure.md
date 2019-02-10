@@ -11,8 +11,13 @@ This is where most of the action in the application happens. This is the classes
 
 It does a lot, however it does nothing with the database. That is handled by the following classes.
 
-## Database connection and helper
-TODO: Add info
+## Database connection and database helper
+The database connection is a Singleton, which means it can only be instantiated once. The database information (e.g. password, username and databasename) are safed in thiss class. 
+The database helper is where all queries are executed, and thus requires the databaseconnection to function. 
+For each query, a connection should be requested by calling the getConnection() function in the DatabaseConnection class.
+After executing the query it is good practice to close the connection.
+
+For the time being the database connection is not secure as it travels over regular TCP, rather than the encrypted version named SSL. This is due to the fact that the Oege server does not support SSL connections, but may decide to do so in the near future.
 
 ## Dialog fragments
 TODO: Add info
