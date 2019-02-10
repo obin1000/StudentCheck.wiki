@@ -7,7 +7,7 @@ As for now, only the Android app is up to date and documented. We think that the
 Happy coding!
 
 **Contents:**
-* [How to install](https://github.com/obin1000/StudentCheck/wiki/How-to-install)
+* [How to install](./How-to-install)
 * [Interfaces explained](https://github.com/obin1000/StudentCheck/wiki/Interfaces-explained)
 * [Class structure](https://github.com/obin1000/StudentCheck/wiki/Class-structure)
 * [Sequence example](https://github.com/obin1000/StudentCheck/wiki/Sequence-example)
