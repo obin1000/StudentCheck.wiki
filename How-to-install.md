@@ -4,6 +4,7 @@
 * Make changes and commit on a regular basis.
 * When everything is well, make a pull request to this repository.
 
+
 ## Android application:
 **The application automatically creates the required tables in your Oege database when logging in to the app for the first time, so it isn't necessary to run any SQL. This works out of the box.**
 * The Android device needs to have a NFC scanner!
@@ -14,6 +15,7 @@
 * Pair your phone to your computer (You have to turn on Developer options and Debug modus in your phone).
 * Build the application on your Android device and you should be able to login the app, using your Oege credentials.
 	
+
 ## Java application:
 ### Database
 * Make your own phpmyadmin database
