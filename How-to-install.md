@@ -1,16 +1,21 @@
 # How to install
+## General
+* Fork this git repository.
+* Make changes and commit on a regular basis.
+* When everything is well, make a pull request to this repository.
+
 ## Database:
 * Make your own phpmyadmin database
 * For example tables, run the sql code in your database. The SQL code is in the following directory: example_database_tables
 * Tip: Make regular updates of your database, so when something goes wrong you still have your latest database.
 
 ## Android application:
+**The application automatically creates the required tables in your Oege database when logging in to the app for the first time, so it isn't necessary to run any SQL. This works out of the box.**
 * The Android device needs to have a NFC scanner!
 * Install Android Studio.
-* Open the directory android\SymposiumCheckIn .
-* Fill in your database information, in the DatabaseHelper class.
-* Pair your phone to your computer (You have to turn on Developer options and Debug modus).
-* Build the application on your Android device and you can scan student cards.
+* Create a new project via the option "Check out from version control", and select your forked project.
+* Pair your phone to your computer (You have to turn on Developer options and Debug modus in your phone).
+* Build the application on your Android device and you should be able to login the app, using your Oege credentials.
 	
 ## Java application:
 * Install Netbeans.
