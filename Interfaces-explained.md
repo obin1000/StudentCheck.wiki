@@ -1,11 +1,11 @@
 # Interfaces explained
 
 ## Homescreen
-![Insert Homescreen_Disabled image](https://github.com/obin1000/StudentCheck/blob/master/Images/Homescreen_Disabled.jpg?raw=true)
-![Insert Homescreen_Enabled image](https://github.com/obin1000/StudentCheck/blob/master/Images/Homescreen_Enabled.jpg?raw=true)
+![Insert Homescreen_Disabled image](https://github.com/obin1000/StudentCheck/blob/master/Images/Homescreen_Disabled.jpg?raw=true=50x100)
+![Insert Homescreen_Enabled image](https://github.com/obin1000/StudentCheck/blob/master/Images/Homescreen_Enabled.jpg?raw=true=50x100)
 
 ## Slidebar
-![Insert Slidebar image](https://github.com/obin1000/StudentCheck/blob/master/Images/Slidebar.jpg?raw=true)
+![Insert Slidebar image](https://github.com/obin1000/StudentCheck/blob/master/Images/Slidebar.jpg?raw=true=50x100)
 
 ## Checked In
 TODO: implement Checked In page
