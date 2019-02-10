@@ -2,12 +2,12 @@
 
 ## Homescreen
 
-<img src="https://github.com/obin1000/StudentCheck/blob/master/Images/Homescreen_Disabled.jpg?raw=true" width=10%>
-<img src="https://github.com/obin1000/StudentCheck/blob/master/Images/Homescreen_Enabled.jpg?raw=true" width="10%">
+<img src="https://github.com/obin1000/StudentCheck/blob/master/Images/Homescreen_Disabled.jpg?raw=true" width="50%">
+<img src="https://github.com/obin1000/StudentCheck/blob/master/Images/Homescreen_Enabled.jpg?raw=true" width="50%">
 
 
 ## Slidebar
-<img src="https://github.com/obin1000/StudentCheck/blob/master/Images/Slidebar.jpg?raw=true" width="48">
+<img src="https://github.com/obin1000/StudentCheck/blob/master/Images/Slidebar.jpg?raw=true" width="50%">
 
 ## Checked In
 TODO: implement Checked In page
