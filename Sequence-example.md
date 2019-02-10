@@ -1,3 +1,0 @@
-# Sequence example
-
-seqseqseq
